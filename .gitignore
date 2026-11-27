@@ -1,0 +1,6 @@
+.vscode/
+audio/
+Tha-ASR/
+whisper.cpp/
+ggml-km-q4_0.bin
+ggml-model.bin
